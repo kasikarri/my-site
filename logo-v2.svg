@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 64" role="img" aria-label="Kasi — Government AI &amp; AWS Consulting">
+  <title>Kasi</title>
+
+  <!-- ── Left accent bar (structural anchor for the K) ── -->
+  <rect x="0" y="0" width="1.5" height="46" fill="#4e8ab0" opacity="0.7"/>
+
+  <!-- ── K in DM Serif Display italic ── -->
+  <text
+    x="9" y="43"
+    font-family="'DM Serif Display', Georgia, serif"
+    font-style="italic"
+    font-size="44"
+    fill="currentColor">K</text>
+
+  <!-- ── Accent underline beneath K only ── -->
+  <rect x="9" y="46" width="26" height="1.5" fill="#4e8ab0"/>
+
+  <!-- ── ASI in IBM Plex Mono ── -->
+  <text
+    x="38" y="43"
+    font-family="'IBM Plex Mono', 'Courier New', monospace"
+    font-size="33"
+    font-weight="400"
+    letter-spacing="0.07em"
+    fill="currentColor">ASI</text>
+
+  <!-- ── Tagline ── -->
+  <text
+    x="9" y="59"
+    font-family="'IBM Plex Mono', 'Courier New', monospace"
+    font-size="7"
+    font-weight="300"
+    letter-spacing="0.19em"
+    fill="currentColor"
+    opacity="0.45">GOVERNMENT AI &amp; AWS</text>
+
+</svg>

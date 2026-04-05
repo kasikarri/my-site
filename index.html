@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kasi — AI tooling adoption and AWS architecture consulting for government agencies navigating FedRAMP, FISMA, and ATO requirements.">
+  <title>Kasi — Government AI & AWS Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======================================================
+       NAV
+       ====================================================== -->
+  <nav id="nav" aria-label="Primary navigation">
+    <a href="#hero" class="nav-logo" aria-label="Kasi — home">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 52" height="32" aria-hidden="true" focusable="false">
+        <!-- Bracket: vertical bar -->
+        <rect x="0" y="8" width="2.5" height="36" fill="currentColor"/>
+        <!-- Bracket: top cap -->
+        <rect x="0" y="8" width="10" height="2.5" fill="currentColor"/>
+        <!-- Bracket: bottom cap -->
+        <rect x="0" y="41.5" width="10" height="2.5" fill="currentColor"/>
+        <!-- Accent square -->
+        <rect x="14" y="18.5" width="14" height="14" fill="#4e8ab0"/>
+        <!-- Vertical separator -->
+        <rect x="38" y="14" width="1" height="24" fill="currentColor" opacity="0.18"/>
+        <!-- Wordmark -->
+        <text x="48" y="32" font-family="'IBM Plex Mono', monospace" font-size="21" font-weight="500" letter-spacing="0.16em" fill="currentColor">KASI</text>
+        <!-- Sub-label -->
+        <text x="49" y="44" font-family="'IBM Plex Mono', monospace" font-size="6.8" font-weight="400" letter-spacing="0.19em" fill="#4e8ab0">GOVERNMENT AI &amp; AWS</text>
+      </svg>
+    </a>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+  </nav>
+
+
+  <!-- ======================================================
+       HERO
+       ====================================================== -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="hero-inner">
+
+        <p class="hero-label label">Government AI &amp; AWS Consulting</p>
+
+        <h1 id="hero-heading" class="hero-headline">
+          AI adoption in government doesn't stall because of the technology.
+          <em>It stalls because of the evaluation criteria.</em>
+        </h1>
+
+        <p class="hero-subhead">
+          Agencies that move past the stall have one thing in common: they evaluated tools against their actual compliance posture —
+          <strong>FedRAMP, FISMA, ATO requirements</strong> — before procurement, not after.
+          That's the work I do.
+        </p>
+
+        <a href="#contact" class="btn-primary">Get in touch</a>
+
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       ABOUT
+       ====================================================== -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-num">01</span>
+        <hr class="section-rule">
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-heading-col reveal">
+          <h2 id="about-heading">What you get</h2>
+        </div>
+
+        <div class="about-body">
+          <p class="reveal reveal-delay-1">
+            Most agencies arrive at the same stall: a modernization mandate from above, a shortlist of AI tools that passed the demo, and a compliance review that kills every proposal before it reaches procurement. The problem is rarely the technology. It's the absence of an evaluation process built around your actual authorization requirements from the start.
+          </p>
+          <p class="reveal reveal-delay-2">
+            Engagements are hands-on. I work inside government — I've navigated the same ATO timelines, security review boards, and procurement constraints you're working around. I write code, review architecture, and evaluate tooling against the specific requirements of your environment. Clients get specific, actionable guidance at every step, not a deliverable that requires another contractor to implement.
+          </p>
+          <p class="reveal reveal-delay-3">
+            The practice is built for engineering leads, IT directors, and procurement decision-makers at federal and state agencies who are working under a modernization mandate and can't afford a six-month evaluation cycle that ends with no decision.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       SERVICES
+       ====================================================== -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-num">02</span>
+        <hr class="section-rule">
+        <h2 id="services-heading" style="white-space: nowrap;">Engagement types</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <span class="service-num">01 / AI Tooling Evaluation</span>
+          <h3>AI Tooling Evaluation</h3>
+          <p>
+            A structured assessment of AI tools — Claude Code, AWS AI services, and adjacent tooling — against your agency's compliance requirements, existing architecture, and developer workflow constraints.
+          </p>
+          <span class="service-deliverable">Output: go/no-go criteria framework — not a vendor comparison matrix</span>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-num">02 / AWS Architecture</span>
+          <h3>AWS Architecture Design &amp; Review</h3>
+          <p>
+            Architecture design or review for FedRAMP-aligned and FISMA-covered environments. Covers service selection, network topology, IAM design, and logging requirements.
+          </p>
+          <span class="service-deliverable">Deliverable: reviewed architecture ready for ATO intake</span>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <span class="service-num">03 / Workflow Modernization</span>
+          <h3>Developer Workflow Modernization</h3>
+          <p>
+            Assessment and redesign of engineering workflows to incorporate AI-assisted development — defining permitted tooling, usage policies, and enforcement mechanisms that hold up under a security review.
+          </p>
+          <span class="service-deliverable">Deliverable: documented policy + implementation plan</span>
+        </div>
+
+        <div class="service-card reveal reveal-delay-3">
+          <span class="service-num">04 / Code Review &amp; Advisory</span>
+          <h3>Code Review &amp; Technical Advisory</h3>
+          <p>
+            Direct code and architecture review with written findings. Specific, line-level feedback where it matters. No abstraction layers between the review and the person who needs to act on it.
+          </p>
+          <span class="service-deliverable">Deliverable: written findings with prioritized action items</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ======================================================
+       CTA
+       ====================================================== -->
+  <section id="cta" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-inner reveal">
+
+        <p class="label" style="margin-bottom: 24px;">Start here</p>
+        <h2 id="cta-heading">The right first step is a short conversation about your constraints.</h2>
+
+        <p>
+          Before any engagement, I need to understand three things: what you're trying to adopt, what compliance framework you're operating under, and where the current evaluation has stalled.
+        </p>
+        <p>
+          Most of that fits in a single exchange. Use the contact form. I respond directly, within one business day.
+        </p>
+
+        <a href="#contact" class="btn-primary">Get in touch</a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       CONTACT
+       ====================================================== -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-num">03</span>
+        <hr class="section-rule">
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-heading-col">
+          <h2 id="contact-heading" class="reveal">Get in touch</h2>
+          <p class="contact-note reveal reveal-delay-1">
+            I respond to every inquiry directly, within one business day.
+          </p>
+          <p class="contact-note reveal reveal-delay-2">
+            When you reach out, I'll read what you've shared and respond with a few direct questions or a suggested 30-minute call. No intake form, no sales process. If I can't help, I'll say so.
+          </p>
+          <!-- Replace with your real email address -->
+          <p class="contact-note contact-email reveal reveal-delay-3">
+            Prefer email? <a href="mailto:hello@kasi.consulting">hello@kasi.consulting</a>
+          </p>
+        </div>
+
+        <div class="contact-form-col reveal reveal-delay-2">
+          <form
+            id="contact-form"
+            name="contact"
+            method="POST"
+            action="#"
+            novalidate
+            aria-label="Contact form"
+          >
+
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="Your full name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="agency">Agency / Organization</label>
+              <input
+                type="text"
+                id="agency"
+                name="agency"
+                placeholder="e.g. Department of Homeland Security"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="role">Role / Title</label>
+              <input
+                type="text"
+                id="role"
+                name="role"
+                placeholder="e.g. IT Director, Engineering Lead"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="message">What you're working on</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Describe the problem, constraint, or evaluation you're navigating."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-field">
+              <label for="referral">How did you find me?</label>
+              <select id="referral" name="referral">
+                <option value="" disabled selected>Select one</option>
+                <option value="colleague">Colleague referral</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="search">Web search</option>
+                <option value="conference">Conference / event</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn-submit">Send</button>
+              <span class="form-note">I respond within one business day.</span>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="footer-wordmark">Kasi</a>
+        <span class="footer-copy">&copy; <span id="year"></span> Kasi. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ======================================================
+       CHAT WIDGETS
+       ====================================================== -->
+  <div id="chat-widget" role="complementary" aria-label="Chat widgets">
+
+    <!-- Q&A Chat panel -->
+    <div id="chat-panel" role="dialog" aria-label="Chat with Kasi" aria-hidden="true">
+      <div id="chat-header">
+        <div>
+          <div id="chat-header-title">Ask Kasi</div>
+          <div id="chat-header-sub">AI assistant — usually answers in seconds</div>
+        </div>
+        <button id="chat-close" aria-label="Close chat">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+      <div id="chat-messages" aria-live="polite" aria-label="Chat messages"></div>
+      <div id="chat-footer">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Type a message..."
+          autocomplete="off"
+          aria-label="Chat message"
+          maxlength="500"
+        >
+        <button id="chat-send" aria-label="Send message">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M14 8H2M14 8L8 2M14 8L8 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Proposal intake panel -->
+    <div id="proposal-panel" role="dialog" aria-label="Get a Proposal" aria-hidden="true">
+      <div id="proposal-header">
+        <div>
+          <div id="proposal-header-title">Get a Proposal</div>
+          <div id="proposal-step-label">Starting...</div>
+        </div>
+        <button id="proposal-close" aria-label="Close proposal">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+      <div id="proposal-progress">
+        <div id="proposal-progress-fill"></div>
+      </div>
+      <div id="proposal-messages" aria-live="polite" aria-label="Proposal conversation"></div>
+      <div id="proposal-footer">
+        <input
+          id="proposal-input"
+          type="text"
+          placeholder="Type your answer..."
+          autocomplete="off"
+          aria-label="Proposal answer"
+          maxlength="500"
+        >
+        <button id="proposal-send" aria-label="Send answer">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M14 8H2M14 8L8 2M14 8L8 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Launcher buttons -->
+    <div id="chat-launchers">
+      <button id="proposal-toggle" aria-expanded="false" aria-controls="proposal-panel">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M3.5 4.5h7M3.5 7h7M3.5 9.5h4.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/>
+        </svg>
+        <span>Get Proposal</span>
+      </button>
+      <button id="chat-toggle" aria-expanded="false" aria-controls="chat-panel">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M14 1H2a1 1 0 00-1 1v8a1 1 0 001 1h3l3 4 3-4h3a1 1 0 001-1V2a1 1 0 00-1-1z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"/>
+        </svg>
+        <span>Ask me anything</span>
+      </button>
+    </div>
+
+  </div>
+
+
+  <!-- ======================================================
+       JS
+       ====================================================== -->
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Nav scroll state
+    const nav = document.getElementById('nav');
+    const onScroll = () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -48px 0px' }
+    );
+    revealEls.forEach(el => observer.observe(el));
+
+    // Contact form — basic client-side handling
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const btn = form.querySelector('.btn-submit');
+      const note = form.querySelector('.form-note');
+
+      // Validate required fields
+      const required = form.querySelectorAll('[required]');
+      let valid = true;
+      required.forEach(field => {
+        if (!field.value.trim()) {
+          field.closest('.form-field').style.borderColor = '#a04040';
+          valid = false;
+        } else {
+          field.closest('.form-field').style.borderColor = '';
+        }
+      });
+
+      if (!valid) return;
+
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      // Replace with actual form submission (Netlify, Formspree, etc.)
+      setTimeout(() => {
+        btn.textContent = 'Sent';
+        note.textContent = 'Message received. I\'ll respond within one business day.';
+        note.style.color = 'var(--accent)';
+        form.reset();
+        setTimeout(() => {
+          btn.textContent = 'Send';
+          btn.disabled = false;
+          note.textContent = 'I respond within one business day.';
+          note.style.color = '';
+        }, 6000);
+      }, 1000);
+    });
+
+    // Clear individual field error state on input
+    form.querySelectorAll('[required]').forEach(field => {
+      field.addEventListener('input', () => {
+        field.closest('.form-field').style.borderColor = '';
+      });
+    });
+  </script>
+
+  <script>
+    // ── Chat + Proposal widgets ──────────────────────────────
+    (function () {
+      const API_ENDPOINT = '/api/chat';
+
+      // Shared: launcher visibility
+      const launchersEl = document.getElementById('chat-launchers');
+      function showLaunchers() { launchersEl.classList.remove('hidden'); }
+      function hideLaunchers() { launchersEl.classList.add('hidden'); }
+
+      // ── Q&A CHAT ─────────────────────────────────────────
+      ;(function () {
+        let history = [];
+        let isSending = false;
+        let isOpen = false;
+
+        const panel     = document.getElementById('chat-panel');
+        const toggleBtn = document.getElementById('chat-toggle');
+        const closeBtn  = document.getElementById('chat-close');
+        const msgsEl    = document.getElementById('chat-messages');
+        const inputEl   = document.getElementById('chat-input');
+        const sendBtn   = document.getElementById('chat-send');
+
+        function openChat() {
+          isOpen = true;
+          hideLaunchers();
+          panel.classList.add('open');
+          panel.setAttribute('aria-hidden', 'false');
+          toggleBtn.setAttribute('aria-expanded', 'true');
+          if (history.length === 0) {
+            appendMsg('assistant',
+              'Hi — I can answer questions about services, approach, or how an engagement works. What are you working on?'
+            );
+          }
+          setTimeout(() => inputEl.focus(), 80);
+        }
+
+        function closeChat() {
+          isOpen = false;
+          panel.classList.remove('open');
+          panel.setAttribute('aria-hidden', 'true');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+          showLaunchers();
+        }
+
+        toggleBtn.addEventListener('click', () => isOpen ? closeChat() : openChat());
+        closeBtn.addEventListener('click', closeChat);
+
+        inputEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+        });
+        sendBtn.addEventListener('click', send);
+
+        function appendMsg(role, text) {
+          const div = document.createElement('div');
+          div.className = 'chat-msg chat-msg-' + role;
+          div.textContent = text;
+          msgsEl.appendChild(div);
+          msgsEl.scrollTop = msgsEl.scrollHeight;
+          return div;
+        }
+
+        function appendTyping() {
+          const div = document.createElement('div');
+          div.className = 'chat-msg chat-msg-assistant chat-typing';
+          div.innerHTML = '<span></span><span></span><span></span>';
+          div.setAttribute('aria-label', 'Typing');
+          msgsEl.appendChild(div);
+          msgsEl.scrollTop = msgsEl.scrollHeight;
+          return div;
+        }
+
+        function setLoading(on) {
+          isSending = on;
+          sendBtn.disabled = on;
+          inputEl.disabled = on;
+        }
+
+        async function send() {
+          const text = inputEl.value.trim();
+          if (!text || isSending) return;
+          setLoading(true);
+          appendMsg('user', text);
+          history.push({ role: 'user', content: text });
+          inputEl.value = '';
+          const typingEl = appendTyping();
+          try {
+            const res = await fetch(API_ENDPOINT, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ messages: history })
+            });
+            typingEl.remove();
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            const reply = data.reply || 'Something went wrong. Please try again.';
+            appendMsg('assistant', reply);
+            history.push({ role: 'assistant', content: reply });
+          } catch (err) {
+            typingEl.remove();
+            appendMsg('assistant', 'Something went wrong on my end. Try again or use the contact form below.');
+          } finally {
+            setLoading(false);
+            inputEl.focus();
+          }
+        }
+      })();
+
+      // ── PROPOSAL INTAKE ───────────────────────────────────
+      ;(function () {
+        let history = [];
+        let isSending = false;
+        let isOpen = false;
+        let started = false;
+        let isComplete = false;
+
+        const panel        = document.getElementById('proposal-panel');
+        const toggleBtn    = document.getElementById('proposal-toggle');
+        const closeBtn     = document.getElementById('proposal-close');
+        const msgsEl       = document.getElementById('proposal-messages');
+        const inputEl      = document.getElementById('proposal-input');
+        const sendBtn      = document.getElementById('proposal-send');
+        const stepLabel    = document.getElementById('proposal-step-label');
+        const progressFill = document.getElementById('proposal-progress-fill');
+
+        function updateProgress(step) {
+          progressFill.style.width = Math.round((step / 6) * 100) + '%';
+          stepLabel.textContent = 'Step ' + step + ' of 6';
+        }
+
+        function openProposal() {
+          isOpen = true;
+          hideLaunchers();
+          panel.classList.add('open');
+          panel.setAttribute('aria-hidden', 'false');
+          toggleBtn.setAttribute('aria-expanded', 'true');
+          if (!started) { started = true; autoStart(); }
+          else if (!isComplete) setTimeout(() => inputEl.focus(), 80);
+        }
+
+        function closeProposal() {
+          isOpen = false;
+          panel.classList.remove('open');
+          panel.setAttribute('aria-hidden', 'true');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+          showLaunchers();
+        }
+
+        toggleBtn.addEventListener('click', () => isOpen ? closeProposal() : openProposal());
+        closeBtn.addEventListener('click', closeProposal);
+
+        inputEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+        });
+        sendBtn.addEventListener('click', send);
+
+        function appendMsg(role, text) {
+          const div = document.createElement('div');
+          div.className = 'chat-msg chat-msg-' + role;
+          div.textContent = text;
+          msgsEl.appendChild(div);
+          msgsEl.scrollTop = msgsEl.scrollHeight;
+          return div;
+        }
+
+        function appendTyping() {
+          const div = document.createElement('div');
+          div.className = 'chat-msg chat-msg-assistant chat-typing';
+          div.innerHTML = '<span></span><span></span><span></span>';
+          div.setAttribute('aria-label', 'Typing');
+          msgsEl.appendChild(div);
+          msgsEl.scrollTop = msgsEl.scrollHeight;
+          return div;
+        }
+
+        function setLoading(on) {
+          isSending = on;
+          sendBtn.disabled = on || isComplete;
+          inputEl.disabled = on || isComplete;
+        }
+
+        async function callAPI() {
+          const res = await fetch(API_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ messages: history })
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        }
+
+        async function autoStart() {
+          setLoading(true);
+          history.push({ role: 'user', content: "I'd like to get a proposal." });
+          const typingEl = appendTyping();
+          try {
+            const data = await callAPI();
+            typingEl.remove();
+            const reply = data.reply || 'Something went wrong. Please try again.';
+            appendMsg('assistant', reply);
+            history.push({ role: 'assistant', content: reply });
+            if (data.intake_step) updateProgress(data.intake_step);
+            if (data.intake_complete) handleComplete(data.intake_data);
+          } catch (err) {
+            typingEl.remove();
+            appendMsg('assistant', 'Something went wrong. Please close and try again.');
+          } finally {
+            setLoading(false);
+            if (!isComplete) setTimeout(() => inputEl.focus(), 80);
+          }
+        }
+
+        async function send() {
+          const text = inputEl.value.trim();
+          if (!text || isSending || isComplete) return;
+          setLoading(true);
+          appendMsg('user', text);
+          history.push({ role: 'user', content: text });
+          inputEl.value = '';
+          const typingEl = appendTyping();
+          try {
+            const data = await callAPI();
+            typingEl.remove();
+            const reply = data.reply || 'Something went wrong. Please try again.';
+            appendMsg('assistant', reply);
+            history.push({ role: 'assistant', content: reply });
+            if (data.intake_step) updateProgress(data.intake_step);
+            if (data.intake_complete) handleComplete(data.intake_data);
+          } catch (err) {
+            typingEl.remove();
+            appendMsg('assistant', 'Something went wrong on my end. Try again or use the contact form.');
+          } finally {
+            setLoading(false);
+            if (!isComplete) inputEl.focus();
+          }
+        }
+
+        async function handleComplete(intakeData) {
+          isComplete = true;
+          progressFill.style.width = '100%';
+          stepLabel.textContent = 'Complete';
+          inputEl.placeholder = 'Intake complete';
+          setLoading(false);
+          try {
+            await fetch('/api/generate-proposal', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ intake_data: intakeData, messages: history })
+            });
+          } catch (e) { /* stub — ignore */ }
+        }
+      })();
+
+    })();
+  </script>
+
+</body>
+</html>
